@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Retail Layout 3D API</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(160deg, #09111f, #122038);
+        color: #eef2ff;
+      }
+      main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      .panel {
+        background: rgba(15, 23, 42, 0.78);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        padding: 24px;
+        margin-top: 20px;
+      }
+      a {
+        color: #7dd3fc;
+      }
+      code {
+        background: rgba(148, 163, 184, 0.16);
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Django 3D Layout API</h1>
+      <p>
+        This page is the backend entry point for the 3D store demo. Open the interactive
+        frontend at <a href="{{ frontend_url }}">{{ frontend_url }}</a>.
+      </p>
+
+      <div class="panel">
+        <h2>Links</h2>
+        <p><a href="{{ frontend_url }}">3D Frontend</a></p>
+        <p><a href="/api/docs">Swagger</a></p>
+        <p><a href="/admin/">Django Admin</a></p>
+      </div>
+
+      <div class="panel">
+        <h2>Admin Account</h2>
+        <p><code>{{ admin_username }}</code> / <code>{{ admin_password }}</code></p>
+      </div>
+    </main>
+  </body>
+</html>
